@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073f97970fd04bfaacdc7550589b1837, type: 3}
+  m_Name: Font Fallback Settings Runtime
+  m_EditorClassIdentifier: 
+  fontSettings: {fileID: 11400000, guid: aa32c58bcd860b94ebdf029e87ead40b, type: 2}
+  font: {fileID: 11400000, guid: f4f53ae33d19f5a47aaaf944ecad9976, type: 2}
+  fallbackFontsPath: Fonts & Materials
+  localizeFallbacks:
+  - language: English
+    fallbackNames:
+    - GaryNotoSansJP0 SDF
+  - language: Japanese
+    fallbackNames:
+    - GaryNotoSansJP0 SDF
+  - language: Korean
+    fallbackNames:
+    - GaryNotoSansKR0 SDF
+  - language: ChineseSimplified
+    fallbackNames:
+    - GaryNotoSansSC0 SDF
+  - language: ChineseTraditional
+    fallbackNames:
+    - GaryNotoSansTC0 SDF
