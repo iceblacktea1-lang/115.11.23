@@ -36,8 +36,16 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - 
-      - 
+      - Bg
+      - "\u9EC3\u660F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - Character
+      - "1\u75DB\u82E6"
       - 
       - 
       - 
@@ -48,11 +56,25 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 2
-      debugIndex: 2
+    - rowIndex: 3
+      debugIndex: 3
       strings:
-      - 
-      - 
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 7
+      strings:
+      - Character
+      - "2\u7D2F"
       - 
       - 
       - 
@@ -63,11 +85,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 3
-      debugIndex: 3
+    - rowIndex: 6
+      debugIndex: 8
       strings:
-      - 
-      - 
+      - Bg
+      - "\u665A\u4E0A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 9
+      strings:
+      - Character
+      - "1\u75DB\u82E6"
       - 
       - 
       - 
@@ -78,8 +108,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 4
-      debugIndex: 6
+    - rowIndex: 8
+      debugIndex: 12
       strings:
       - EndScenario
       isEmpty: 0
@@ -87,7 +117,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Gary/Scenarios/Gary.xls:Start
     type: 1
-    textLength: 105
+    textLength: 165
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: a9985a3e240162c4d8d1525f682c5334, type: 3}
     entityIndexTbl: 
@@ -121,9 +151,41 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "1\u75DB\u82E6"
+      - "\u7537"
+      - "1\u75DB\u82E6"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "1\u75DB\u82E6.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "2\u7D2F"
+      - "\u7537"
+      - "2\u7D2F"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "2\u7D2F.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Gary/Scenarios/Gary.xls:Character
     type: 1
-    textLength: 166
+    textLength: 195
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: a9985a3e240162c4d8d1525f682c5334, type: 3}
   - rows:
@@ -149,9 +211,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u9EC3\u660F"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u9EC3\u660F.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u665A\u4E0A"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u665A\u4E0A.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Gary/Scenarios/Gary.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 132
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: a9985a3e240162c4d8d1525f682c5334, type: 3}
   - rows:
@@ -493,8 +585,16 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - 
-      - 
+      - Bg
+      - "\u9EC3\u660F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - Character
+      - "1\u75DB\u82E6"
       - 
       - 
       - 
@@ -505,11 +605,38 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 2
-      debugIndex: 2
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
       strings:
       - 
-      - 
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - Character
+      - "2\u7D2F"
       - 
       - 
       - 
@@ -520,11 +647,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 3
-      debugIndex: 3
+    - rowIndex: 8
+      debugIndex: 8
       strings:
-      - 
-      - 
+      - Bg
+      - "\u665A\u4E0A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - Character
+      - "1\u75DB\u82E6"
       - 
       - 
       - 
@@ -535,20 +670,20 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 4
-      debugIndex: 4
+    - rowIndex: 10
+      debugIndex: 10
       strings: []
       isEmpty: 1
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 5
-      debugIndex: 5
+    - rowIndex: 11
+      debugIndex: 11
       strings: []
       isEmpty: 1
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 6
-      debugIndex: 6
+    - rowIndex: 12
+      debugIndex: 12
       strings:
       - EndScenario
       isEmpty: 0
@@ -556,6 +691,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Gary/Scenarios/Gary.xls:Start
     type: 1
-    textLength: 105
+    textLength: 165
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: a9985a3e240162c4d8d1525f682c5334, type: 3}
