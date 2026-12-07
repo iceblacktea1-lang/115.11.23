@@ -47,38 +47,78 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - "1\u75DB\u82E6"
+      - 1
       - "\u7537"
-      - "1\u75DB\u82E6"
+      - 1
       - 
       - 
       - 
       - 
       - .5
       - 
-      - "1\u75DB\u82E6.png"
+      - 01.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - lcon/03
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 2
       debugIndex: 2
       strings:
-      - "2\u7D2F"
+      - 2
       - "\u7537"
-      - "2\u7D2F"
+      - 2
       - 
       - 
       - 
       - 
       - .5
       - 
-      - "2\u7D2F.png"
+      - 02.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - lcon/04
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - 2.1
+      - "\u7537"
+      - 2.1
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - 02.1.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - lcon/05
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Gary/Scenarios/Gary.xls:Character
     type: 1
-    textLength: 195
+    textLength: 226
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: a9985a3e240162c4d8d1525f682c5334, type: 3}
   - rows:
@@ -113,7 +153,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 
+      - 5
       - 
       - "\u9EC3\u660F.png"
       isEmpty: 0
@@ -128,15 +168,30 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 
+      - 5
       - 
       - "\u665A\u4E0A.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - Event/USB.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Gary/Scenarios/Gary.xls:Texture
     type: 1
-    textLength: 132
+    textLength: 162
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: a9985a3e240162c4d8d1525f682c5334, type: 3}
   - rows:
@@ -177,9 +232,42 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u5DE6\u908A"
+      - Character
+      - -300
+      - 20
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u4E2D\u9593"
+      - Character
+      - 0
+      - 20
+      - 200
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u53F3\u908A"
+      - Character
+      - 300
+      - 20
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Gary/Scenarios/Gary.xls:Layer
     type: 1
-    textLength: 109
+    textLength: 165
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: a9985a3e240162c4d8d1525f682c5334, type: 3}
   - rows:
@@ -346,9 +434,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - BGM2
+      - BGM2
+      - Bgm
+      - BGM2.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Gary/Scenarios/Gary.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 56
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: a9985a3e240162c4d8d1525f682c5334, type: 3}
   - rows:
