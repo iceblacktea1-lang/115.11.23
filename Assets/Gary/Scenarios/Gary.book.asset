@@ -325,21 +325,21 @@ MonoBehaviour:
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 29
-      debugIndex: 39
+      debugIndex: 37
       strings:
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 30
-      debugIndex: 40
+      debugIndex: 38
       strings:
       - BgOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 31
-      debugIndex: 41
+      debugIndex: 39
       strings:
       - FadeOut
       - '#A6FFA6'
@@ -352,7 +352,7 @@ MonoBehaviour:
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 32
-      debugIndex: 42
+      debugIndex: 40
       strings:
       - FadeIn
       - black
@@ -365,6 +365,18 @@ MonoBehaviour:
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 33
+      debugIndex: 42
+      strings:
+      - Particle
+      - Particle System
+      - "\u6AFB\u82B1"
+      - 
+      - 0
+      - 0
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 34
       debugIndex: 43
       strings:
       - Bg
@@ -372,8 +384,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 34
-      debugIndex: 46
+    - rowIndex: 35
+      debugIndex: 45
       strings:
       - 
       - 1
@@ -387,8 +399,18 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 35
+    - rowIndex: 36
       debugIndex: 47
+      strings:
+      - ParticleOff
+      - Particle System
+      - 
+      - StopEmitting
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 37
+      debugIndex: 49
       strings:
       - 
       - 2
@@ -402,8 +424,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 36
-      debugIndex: 48
+    - rowIndex: 38
+      debugIndex: 55
       strings:
       - EndScenario
       isEmpty: 0
@@ -411,7 +433,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Gary/Scenarios/Gary.xls:Start
     type: 1
-    textLength: 542
+    textLength: 607
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: a9985a3e240162c4d8d1525f682c5334, type: 3}
     entityIndexTbl: 
@@ -634,9 +656,17 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u6AFB\u82B1"
+      - Particle System
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Gary/Scenarios/Gary.xls:Particle
     type: 1
-    textLength: 13
+    textLength: 30
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: a9985a3e240162c4d8d1525f682c5334, type: 3}
   - rows:
@@ -1345,32 +1375,20 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 37
       debugIndex: 37
-      strings: []
-      isEmpty: 1
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 38
-      debugIndex: 38
-      strings: []
-      isEmpty: 1
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 39
-      debugIndex: 39
       strings:
       - '*StoryEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 40
-      debugIndex: 40
+    - rowIndex: 38
+      debugIndex: 38
       strings:
       - BgOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 41
-      debugIndex: 41
+    - rowIndex: 39
+      debugIndex: 39
       strings:
       - FadeOut
       - '#A6FFA6'
@@ -1382,8 +1400,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 42
-      debugIndex: 42
+    - rowIndex: 40
+      debugIndex: 40
       strings:
       - FadeIn
       - black
@@ -1392,6 +1410,24 @@ MonoBehaviour:
       - 
       - 
       - 1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 41
+      debugIndex: 41
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 42
+      debugIndex: 42
+      strings:
+      - Particle
+      - Particle System
+      - "\u6AFB\u82B1"
+      - 
+      - 0
+      - 0
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1411,12 +1447,6 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 45
       debugIndex: 45
-      strings: []
-      isEmpty: 1
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 46
-      debugIndex: 46
       strings:
       - 
       - 1
@@ -1430,8 +1460,30 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 46
+      debugIndex: 46
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
     - rowIndex: 47
       debugIndex: 47
+      strings:
+      - ParticleOff
+      - Particle System
+      - 
+      - StopEmitting
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 48
+      debugIndex: 48
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 49
+      debugIndex: 49
       strings:
       - 
       - 2
@@ -1445,8 +1497,38 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 48
-      debugIndex: 48
+    - rowIndex: 50
+      debugIndex: 50
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 51
+      debugIndex: 51
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 52
+      debugIndex: 52
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 53
+      debugIndex: 53
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 54
+      debugIndex: 54
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 55
+      debugIndex: 55
       strings:
       - EndScenario
       isEmpty: 0
@@ -1454,6 +1536,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Gary/Scenarios/Gary.xls:Start
     type: 1
-    textLength: 542
+    textLength: 607
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: a9985a3e240162c4d8d1525f682c5334, type: 3}
